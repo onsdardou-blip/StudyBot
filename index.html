@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header>
+            <div class="titre">
+                <span class="logo">🤖</span>
+                <div>
+                    <h1>StudyBot</h1>
+                    <p>Ton coach d'apprentissage en développement web</p>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="btn-theme" title="Changer de thème">🌙</button>
+                <button id="btn-reset" title="Nouvelle conversation">🗑️ Nouvelle conversation</button>
+            </div>
+        </header>
+
+        <div class="modes">
+            <button class="mode actif" data-mode="debutant">🌱 Débutant</button>
+            <button class="mode" data-mode="avance">🚀 Avancé</button>
+            <button class="mode" data-mode="quiz">🧠 Quiz</button>
+        </div>
+
+        <div id="chat"></div>
+
+        <div id="suggestions"></div>
+
+        <div id="questions"></div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+    <script src="js/chatbot.js"></script>
+
+
+</body>
+</html>
